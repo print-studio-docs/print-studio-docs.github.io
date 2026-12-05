@@ -1,0 +1,1 @@
+export{n as mountStandaloneView}from"./standalone-C46w1Rw2-CddqqZjU.js";

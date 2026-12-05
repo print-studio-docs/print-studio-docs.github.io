@@ -1,0 +1,1 @@
+var e=[[`精品咖啡豆·耶加雪菲`,`浅烘 250g`,68,62],[`精品咖啡豆·曼特宁`,`深烘 250g`,58,52],[`挂耳咖啡 10 包装`,`中度烘培`,42,38],[`冷萃咖啡液 5 袋装`,`冷萃原液`,49,45],[`精品咖啡豆·瑰夏`,`水洗 100g`,128,118],[`桂花风味咖啡豆`,`特调 250g`,55,49]],t={items:Array.from({length:48},(t,n)=>{let[r,i,a,o]=e[n%e.length];return{name:r,spec:i,price:a,memberPrice:o,sku:`69${String(4821e5+n*13).padStart(10,`0`)}`}})};export{t as input};
