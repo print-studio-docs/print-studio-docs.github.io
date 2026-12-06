@@ -1,0 +1,1 @@
+export{n as mountStandaloneView}from"./standalone-D-CL79vM-DAwdDMVS.js";
