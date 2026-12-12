@@ -1,0 +1,1 @@
+export{ut as mountStandaloneView}from"./standalone-Cmf_PGXY-93ALscYR.js";
